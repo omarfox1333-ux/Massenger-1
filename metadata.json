@@ -1,0 +1,8 @@
+{
+  "name": "A&O Messenger",
+  "description": "تطبيق مراسلة فوري بتصميم عصري يدعم الوضع الليلي والنهاري، مع نظام تسجيل دخول ومحاكاة لقاعدة بيانات محلية.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
